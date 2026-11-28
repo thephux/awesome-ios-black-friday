@@ -44,6 +44,7 @@ Picked for this list: deals of 35% or more on iPhone and iPad apps, and 50% or m
 | [SinceWhen: Days Since Tracker](https://devapt.com/sincewhen) | iOS | SinceWhen is a one-tap tracker for things you do now and then, like haircuts, meds and oil changes. | 💸 ♾️ **50% OFF** · $59.99 → $29.99 · no code | Nov 20 – Dec 1 |
 | [YumPal](https://elevenapril.com/yumpal) | iOS | Visual food memory journal: snap a meal worth remembering and it lands on a timeline, dated and pinned to where you ate it. | ♾️ **37% OFF** · $29.99 → $18.99 · code `BLACKFRIDAY` | until Nov 30 |
 | [Mic to Speaker: Microphone](https://apps.apple.com/app/id6751250098) | iOS | Turns your phone into a live microphone for any Bluetooth speaker, for karaoke and announcements. | ♾️ **40% OFF Lifetime** · $49.99 → $29.99 · no code | Nov 21 – Nov 30 |
+| [ZenJournal](https://apps.apple.com/app/id1399816360) | iOS, iPadOS | Minimalist journal that opens to a blank line: thoughts, voice notes and photos on one timeline, synced through iCloud. · [Website](https://thezenjournal.com) | ♾️ **40% OFF Lifetime** · $99.99 → $59.99 · code `ZEN40LIFE` · **40% OFF** first year of Yearly · $29.99 → $17.99 · code `ZEN40` (new and lapsed subscribers) | until Dec 7 |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
@@ -83,6 +84,7 @@ Picked for this list: deals of 35% or more on iPhone and iPad apps, and 50% or m
 | [Y-Pod](https://www.y-pod.app/#black-friday) | iOS, iPadOS | Privacy-first life planner for goals, tasks, habits, budgets and journaling on iPhone and iPad. | 💸 ♾️ **50% OFF Pro Lifetime** · $99.99 → $49.99 | Nov 23 – Nov 30 |
 | [Yonder](https://appsbymo.app/yonder/) | iOS, macOS | Your bookmarks and open tabs in the address bar you already use, then the real site, with no ads; plus a bookmark keyboard for… | 💸 **50% OFF** · $6.99 → $3.49 · code `BLACKFRIDAY` | Nov 9 – Dec 1 |
 | [PureScribe](https://apps.apple.com/app/id6797195935) | iOS, iPadOS, macOS | On-device speech to text: drop in an interview, lecture or meeting and get a timestamped transcript, with nothing uploaded. | 💸 ♾️ **50% OFF Pro (one-time purchase)** · $9.99 → $4.99 · no code | Nov 27 – Dec 1 |
+| [DoubleMemory](https://apps.apple.com/app/id6737529034) | iOS, iPadOS, macOS | Save links, notes and images, find them with tags and search, read or listen later, synced through iCloud. · [Website](https://doublememory.com) | ♾️ **40% OFF Lifetime** · $79.99 → $47.99 · code `DM40LIFE` · **40% OFF** first year of Yearly · $29.99 → $17.99 · code `DM40` (new and lapsed subscribers) | until Dec 7 |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
