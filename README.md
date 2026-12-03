@@ -14,7 +14,7 @@ Got an indie Apple app with a Black Friday deal? [Add it with a pull request](#-
 
 - [🗓️ 2026](#️-2026)
   - [🏠 Lifestyle & Social](#-lifestyle--social) `10`
-  - [✅ Productivity](#-productivity) `31`
+  - [✅ Productivity](#-productivity) `32`
   - [💪 Health & Fitness](#-health--fitness) `9`
   - [📸 Photo & Video](#-photo--video) `17`
   - [💰 Finance](#-finance) `7`
@@ -83,6 +83,7 @@ Picked for this list: deals of 35% or more on iPhone and iPad apps, and 50% or m
 | [Y-Pod](https://www.y-pod.app/#black-friday) | iOS, iPadOS | Privacy-first life planner for goals, tasks, habits, budgets and journaling on iPhone and iPad. | 💸 ♾️ **50% OFF Pro Lifetime** · $99.99 → $49.99 | Nov 23 – Nov 30 |
 | [Yonder](https://appsbymo.app/yonder/) | iOS, macOS | Your bookmarks and open tabs in the address bar you already use, then the real site, with no ads; plus a bookmark keyboard for… | 💸 **50% OFF** · $6.99 → $3.49 · code `BLACKFRIDAY` | Nov 9 – Dec 1 |
 | [PureScribe](https://apps.apple.com/app/id6797195935) | iOS, iPadOS, macOS | On-device speech to text: drop in an interview, lecture or meeting and get a timestamped transcript, with nothing uploaded. | 💸 ♾️ **50% OFF Pro (one-time purchase)** · $9.99 → $4.99 · no code | Nov 27 – Dec 1 |
+| [Taskade](https://www.taskade.com/pricing) | iOS, iPadOS, macOS | Tasks, notes, AI agents and Taskade Genesis apps on iPhone, iPad and Mac; cross-platform sync with web and Android. · [App Store](https://apps.apple.com/app/id1264713923) | **30% OFF first year** · $120 → $84 · code `CYBER` (yearly plan, new subscribers, payment page) | until Dec 31 |
 
 <p align="right"><a href="#contents">↑ Back to contents</a></p>
 
