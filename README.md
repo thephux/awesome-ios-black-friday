@@ -109,7 +109,7 @@ Picked for this list: deals of 35% or more on iPhone and iPad apps, and 50% or m
 | App | Platforms | Description | Deal | Dates |
 | --- | --- | --- | --- | --- |
 | [AudioRecorder.app](https://apps.apple.com/app/apple-store/id6742782372) | macOS | Record system audio and microphone on your Mac in one click, no drivers needed. | 💸 ♾️ **60% OFF** · $24.99 → $9.99 · no code | Nov 20 – Dec 1 |
-| [Crisp](https://crispvideo.app/) | macOS | Offline video and photo upscaler and restorer for Mac (Apple silicon, macOS 14+) and Windows 10/11. | 💸 **50% OFF** · $29 → $14.50 · no code | until Nov 30 |
+| [Crisp](https://crispvideo.app/) | macOS | Offline video and photo upscaler and restorer for Mac (Apple silicon, macOS 14+) and Windows 10/11. | 💸 only $9.99, then $29.99 · no code needed | until Jan 31 |
 | [Culla](https://getculla.com/) | iOS, iPadOS, macOS | Photo culling app for Mac, iPhone and iPad that works on the memory card: keep, reject or tag each photo, with on-device AI… | ♾️ **40% OFF** · $24.99 → $14.99 · no code | until Nov 30 |
 | [Darkroom](https://darkroom.co/black-friday) | iOS | Darkroom is the Apple Design Award winning premium photo editing and video processing app designed for creators who value… | 💸 **50% OFF** · code `BLACKFRIDAY26` | until Dec 3 |
 | [Digital Photo Frame App](https://digitalphotoframeapp.com/) | iOS, iPadOS, macOS, tvOS, visionOS | Turns your iPhone, iPad, Mac or Apple TV into a digital photo frame, with slideshows from iCloud shared albums and Google Photos. | 💸 **50% OFF yearly** · $19.99 → $9.99 · no code | until Dec 1 |
